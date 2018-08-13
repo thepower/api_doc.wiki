@@ -53,7 +53,7 @@ C — the lowest part of the address checksum (the last 2 digits of the checksum
 Let's look at how each part is coded.
 As already mentioned, the first 4 characters of the address in the text representation encode the identifier of the group, but the letters and digits are transformed according to different rules. The letters (the first 2 characters) represent a number in the 26-digit number system (ie A-0, B-1, C-2, ..., Z-25). Numbers (ie the next 2 symbols) are considered in the 10th notation. Example of calculating the group number for different addresses (`AA10` - group number 10<sub>10</sub> (in decimal notation) or 1010<sub>2</sub> (in binary system), `BD56` - group number 2956<sub>10</sub> or 101110001100<sub>2</sub>):
 
-![](https://git.thepower.io/thepower/api_doc_v1/raw/branch/master/wiki/raw/image00.png)
+![](https://github.com/thepower/api_doc/blob/master/wiki/raw/image00.png)
 
 
 The following 14 characters encode the identifiers of the address and wallet blocks in the block. These characters should be considered as a number in the decimal number system; this number simply needs to be converted to a binary system.
@@ -78,7 +78,7 @@ Example of calculating CRC32 from our PHP address:
 
 In our case, the address checksum in the decimal system will be 69322041210. In the example for clarity, the same checksum is presented in hexadecimal notation.
 
-![image2](https://git.thepower.io/thepower/api_doc_v1/raw/branch/master/wiki/raw/image02.png)
+![image2](https://github.com/thepower/api_doc/blob/master/wiki/raw/image02.png)
 
 The last two digits of the checksum written in the decimal system will be 12. These characters are written in our address as a checksum, the checksum converges, the address is converted correctly.
 
@@ -110,6 +110,6 @@ A0000000FE00007D
 
 An example of calculating a checksum in PHP:
 
-![image4](https://git.thepower.io/thepower/api_doc_v1/raw/branch/master/wiki/raw/image04.png)
+![image4](https://github.com/thepower/api_doc/blob/master/wiki/raw/image04.png)
 
 The two last symbols of the checksum in the hexadecimal representation of `F0` are exactly the same as written for the address in the text representation from our example.

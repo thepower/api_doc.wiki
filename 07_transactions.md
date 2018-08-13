@@ -76,7 +76,7 @@ This object is serialized to the message pack format, and then encoded in base64
 
 Example of generating a transaction
 
-![image8](https://git.thepower.io/thepower/api_doc_v1/raw/branch/master/wiki/raw/image08.png)
+![image8](https://github.com/thepower/api_doc/blob/master/wiki/raw/image08.png)
 
 The program in php language with the help of which this data was computed:
 

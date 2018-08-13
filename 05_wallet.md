@@ -25,7 +25,7 @@ Examples:<br>
 
 Examples of requests (curl is used to execute http requests and the jq program for highlighting the json syntax):
 
-![image5](https://git.thepower.io/thepower/api_doc_v1/raw/branch/master/wiki/raw/image05.png)
+![image5](https://github.com/thepower/api_doc/blob/master/wiki/raw/image05.png)
 
 Description of the fields of the info block:
 
@@ -72,8 +72,8 @@ function der2pem($der_data, $type='PUBLIC KEY') {
 
 An example of work. The program converts the public key of one of the wallets to PEM format, and also loads this key for further work with openssl. Execution of openssl_pkey_get_public fails due to the key problem. The resource (4) of type (OpenSSL key) row at the end says that there were no errors, the key was correctly converted and openssl accepted this key for further work.
 
-![image6](https://git.thepower.io/thepower/api_doc_v1/raw/branch/master/wiki/raw/image06.png)
+![image6](https://github.com/thepower/api_doc/blob/master/wiki/raw/image06.png)
 
 It is also possible to obtain a public key in PEM format. To do this, you must pass the GET parameter `pubkey=pem`:
 
-![image7](https://git.thepower.io/thepower/api_doc_v1/raw/branch/master/wiki/raw/image07.png)
+![image7](https://github.com/thepower/api_doc/blob/master/wiki/raw/image07.png)

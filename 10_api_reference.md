@@ -11,7 +11,7 @@
 Request type: GET
 Response:
 client (string): ip client address
-Example of use: <img src="https://git.thepower.io/thepower/api_doc_v1/raw/branch/master/wiki/raw/image10.png" alt="image10">
+Example of use: <img src="https://github.com/thepower/api_doc/blob/master/wiki/raw/image10.png" alt="image10">
 </td>
   </tr>
   <tr>
@@ -28,7 +28,7 @@ public_key (string): public node key
 sync_peers (array of strings): identifiers of neighboring nodes with which communication is established
 ver (string): node software version
 
-Example of use: <img src="https://git.thepower.io/thepower/api_doc_v1/raw/branch/master/wiki/raw/image11.png" alt="image11">
+Example of use: <img src="https://github.com/thepower/api_doc/blob/master/wiki/raw/image11.png" alt="image11">
 </td>
   </tr>
   <tr>
@@ -39,7 +39,7 @@ Response:
 chain (integer): the number of the  wallet related chain
 address (string): the address converted to a binary representation
 txtaddress (string): the address converted to a text representation
-Example of use: <img src="https://git.thepower.io/thepower/api_doc_v1/raw/branch/master/wiki/raw/image12.png" alt="image12">
+Example of use: <img src="https://github.com/thepower/api_doc/blob/master/wiki/raw/image12.png" alt="image12">
 </td>
   </tr>
   <tr>
@@ -61,7 +61,7 @@ pubkey (string): public wallet key in DER format
 seq (integer): seq of the last successful transaction. In a new transaction, seq must be strictly greater than this number
 t (integer): the time of the last transaction that made changes to this wallet (the time of the last transaction with the purse). Time in microseconds.
 
-Example of use: <img src="https://git.thepower.io/thepower/api_doc_v1/raw/branch/master/wiki/raw/image13.png" alt="image13">
+Example of use: <img src="https://github.com/thepower/api_doc/blob/master/wiki/raw/image13.png" alt="image13">
 </td>
   </tr>
   <tr>
@@ -73,7 +73,7 @@ Input parameters:
 Response:
 Information about the assignment of fields is presented in the chapter "Operations with blocks"
 
-Example of use: <img src="https://git.thepower.io/thepower/api_doc_v1/raw/branch/master/wiki/raw/image14.png" alt="image14">
+Example of use: <img src="https://github.com/thepower/api_doc/blob/master/wiki/raw/image14.png" alt="image14">
 
 </td>
   </tr>
@@ -86,7 +86,7 @@ Input parameters:
 Response:
 Information about the assignment of fields is presented in the chapter "Operations with blocks"
 
-Example of use: <img src="https://git.thepower.io/thepower/api_doc_v1/raw/branch/master/wiki/raw/image15.png" alt="image15">
+Example of use: <img src="https://github.com/thepower/api_doc/blob/master/wiki/raw/image15.png" alt="image15">
 </td>
   </tr>
   <tr>
@@ -104,7 +104,7 @@ Input parameters:
 public_key (string): public wallet key in DER encoding (how to generate a pair of keys using openssl and convert them to DER format is described in the chapter on Cryptography).
 Response:
 txid (string): the transaction identifier after which the wallet will be created in the next block
-Example of use: <img src="https://git.thepower.io/thepower/api_doc_v1/raw/branch/master/wiki/raw/image16.png" alt="image16">
+Example of use: <img src="https://github.com/thepower/api_doc/blob/master/wiki/raw/image16.png" alt="image16">
 </td>
   </tr>
 </table>
