@@ -47,7 +47,7 @@ In the table, data types in terms of msgpack are given are not accidentally. Con
 
 **1. To generate the transaction signature at the beginning of the array in the previous step, add the transaction label to the row 'tx':**
 
-```json
+```js
 ['Tx', From, To, Amount, Currency, Timestamp, Seq, Json]
 ```
 
@@ -56,7 +56,7 @@ Next, serialize the resulting array into the messagepack format. Attention! All 
 
 **2. The sha256 hash is derived from the transaction body serialized in the message pack and is signed using a private wallet key.** The signature is stored in an array of signatures. Each element of the signature array is an array of 2 elements: the public purse key in the format der, the computed signature:
 
-```json
+```js
 
 [ [pub_key, sign] ]
 
@@ -66,8 +66,8 @@ In our example, the signature array consists of a single element.
 
 **3. We form the signed and packed transaction.** To do this, we form an object (in some programming languages this data structure is called a hashmap or an associative array, in terms of msgpack this is a fixmap) of the following content:
 
-```json
-"type" => row “tx”,
+```
+"type" => row "tx",
 "tx" => transaction body,
 "sig" => signature array
 ```
