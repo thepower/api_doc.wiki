@@ -1,22 +1,23 @@
-# This is the documentation repo for Power_API v.0.1. 
-> ThePower.io - high speed blockchain: instant 100,000+ tps, real-time auto scalable sharding + synchronous consensus.
+This is the documentation repo for Power_API v.0.1. 
 
-[01_common_terms](01_common_terms) Common Terms
+[ThePower.io](https://thepower.io) - high speed blockchain: instant 100,000+ tps, real-time auto scalable sharding + synchronous consensus.
 
-[02_cryptography](02_cryptography) Cryptography
+1. [Common Terms](01_common_terms)
 
-[03_addresses](03_addresses) Addresses
+1. [Cryptography](02_cryptography)
 
-[04_working_with_the_api](04_working_with_the_api) Working with the API. General provisions
+1. [Addresses](03_addresses)
 
-[05_wallet](05_wallet) Wallet
+1. [Working with the API. General provisions](04_working_with_the_api) 
 
-[06_msgpack](06_msgpack) Message Pack
+1. [Wallet](05_wallet) 
 
-[07_transactions](07_transactions) Transactions
+1. [Message Pack](06_msgpack) 
 
-[08_wallet_resistration](08_wallet_resistration) Wallet registration
+1. [Transactions](07_transactions) 
 
-[09_block_operations](09_block_operations) Block operations
+1. [Wallet registration](08_wallet_resistration) 
 
-[10_api_reference](10_api_reference) API reference
+1. [Block operations](09_block_operations) 
+
+1. [API reference](10_api_reference)
