@@ -1,6 +1,13 @@
+[![Community Chat](https://img.shields.io/badge/Communuty-Telegram-blue.svg)](https://t.me/thepower_en) [![Dev Chat](https://img.shields.io/badge/Developers%20community-Telegram-green.svg)](https://t.me/thepower_dev)
+
+
+> [ThePower.io](https://thepower.io) - high speed blockchain: instant 100,000+ tps, real-time auto scalable sharding + synchronous consensus.
+
+
 This is the documentation repo for Power_API v.0.1. 
 
-[ThePower.io](https://thepower.io) - high speed blockchain: instant 100,000+ tps, real-time auto scalable sharding + synchronous consensus.
+### Content:
+
 
 1. [Common Terms](01_common_terms)
 
