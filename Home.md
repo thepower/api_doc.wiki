@@ -1,4 +1,5 @@
-# The Power API v0.1 alpha
+# This is the documentation repo for Power_API v.0.1. 
+> ThePower.io - high speed blockchain: instant 100,000+ tps, real-time auto scalable sharding + synchronous consensus.
 
 [01_common_terms](01_common_terms) Common Terms
 
