@@ -15,13 +15,21 @@
   </tr>
   <tr>
     <td>input parameters</td>
-    <td>{"public_key": "there must be a public key in the format DER in base64"}</td>
+    <td>{<br>
+  "public_key": "there must be a public key in the format DER in base64",<br>
+  "pow": "proof of work string (see description below)",<br>
+  "timestamp": "current time in unixtime format"<br>
+}<br><br>
+
+Parameter pow may be optional in testnet.
+
+</td>
   </tr>
   <tr>
     <td>Response</td>
-    <td>{
-  "txid": “ transaction identifier”,
-  “pkey”: “public key”
+    <td>{<br>
+  "txid": "transaction identifier",<br>
+  "pkey": "public key"<br>
 }</td>
   </tr>
 </table>
