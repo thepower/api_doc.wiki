@@ -37,3 +37,15 @@ Parameter pow may be optional in testnet.
 Registering a wallet, in terms of blockchain - this is a special type of transaction. Upon successful completion of the request, the txid field of the response contains the transaction identifier. By this identifier, you can find out whether the transaction is included in the block (`/api/tx/status/{txid}`, see the chapter on transactions). Since the transaction is included in the purse block registered. The response is: `{"res":{"ok":true,"res":"AA100000006710892607"},"ok":true}`
 
 ![image9](https://github.com/thepower/api_doc/blob/master/wiki/raw/image09.png)
+
+### How to compute the pow parameter
+
+You should use the following string as the Pow parameter: `invite_code timestamp nonce`.
+
+ * invite_code - invite code or empty string
+ * timestamp - the same number as transaction timestamp
+ * nonce - any string or number
+
+Parameters in string are divided by spaces.
+
+You should iterate the nonce parameter. At the final step you need to have a string which has at least $difficulty leading zero bits of sha512 hash.
