@@ -28,3 +28,5 @@ This is the documentation repo for Power_API v.0.1.
 1. [Block operations](09_block_operations) 
 
 1. [API reference](10_api_reference)
+
+1. [Transactions v2 example](11_transactions_v2)
