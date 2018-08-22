@@ -1,5 +1,7 @@
 ## Transactions v2
 
+Here are examples how to encode registration transaction v2 and money transfer transaction v2.
+
 ```php
 
 <?php
