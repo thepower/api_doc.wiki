@@ -123,4 +123,4 @@ From the private key created by openssl we get the key with the following comman
 
 `openssl ec -in key.priv.pem -conv_form compressed -outform DER | dd bs=1 skip=53 > key.raw.bin`
 
-In this example, the dd program removes the first 53 bytes from the data received from the openssl program.
+In this example, the dd removes the first 53 bytes from the data received from the openssl program (it skips ASN.1 header and writes only the key in file 'key.raw.bin'). The size of the 'key.raw.bin' file should be 33 bytes.
