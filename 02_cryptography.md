@@ -121,6 +121,6 @@ In order to register, you need to create a compressed public key (such a key tha
 
 From the private key created by openssl we get the key with the following command:
 
-`openssl ec -in key.priv.pem -conv_form compressed -outform DER | dd bs=1 iseek=53 > key.raw.bin`
+`openssl ec -in key.priv.pem -conv_form compressed -outform DER | dd bs=1 skip=53 > key.raw.bin`
 
 In this example, the dd program removes the first 53 bytes from the data received from the openssl program.
