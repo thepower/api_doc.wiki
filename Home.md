@@ -3,10 +3,18 @@
 
 > [ThePower.io](https://thepower.io) - high speed blockchain: instant 100,000+ tps, real-time auto scalable sharding + synchronous consensus.
 
+# This is the documentation repo for Power_API v.0.1 
 
-This is the documentation repo for Power_API v.0.1. 
+## Endpoint:
+* **Recommended shard:** ch1.rpc.testnet.thepower.io:43281/api
 
-### Content:
+* **Proxy:** wallet.thepower.io/api/chain/1
+
+* **Other shards:** nodes/{chain number} 
+
+* **Example:** ch1.rpc.testnet.thepower.io:43281/api/nodes/1t
+
+## Content:
 
 
 1. [Common Terms](01_common_terms)
@@ -21,12 +29,12 @@ This is the documentation repo for Power_API v.0.1.
 
 1. [Message Pack](06_msgpack) 
 
-1. [Transactions](07_transactions) 
+1. [Transactions v.1](07_transactions)
+
+1. [Transactions v.2 example](11_transactions_v2) 
 
 1. [Wallet registration](08_wallet_resistration) 
 
 1. [Block operations](09_block_operations) 
 
 1. [API reference](10_api_reference)
-
-1. [Transactions v2 example](11_transactions_v2)
