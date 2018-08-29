@@ -8,11 +8,11 @@
 ## Endpoint:
 * **Recommended shard:** ch1.rpc.testnet.thepower.io:43281/api
 
-* **Proxy:** wallet.thepower.io/api/chain/1
+* **Proxy:** wallet.thepower.io/api/chain/1 - this proxy routes request from path /api/chain/X/ to /api/ at random node in chain X.  
 
-* **Other shards:** nodes/{chain number} 
+* **Other shards:** /api/nodes/{chain number}
 
-* **Example:** ch1.rpc.testnet.thepower.io:43281/api/nodes/1t
+* **Example:** ch1.rpc.testnet.thepower.io:43281/api/nodes/1
 
 ## Content:
 
