@@ -33,7 +33,7 @@
 
 1. [Transactions v.2 example](11_transactions_v2) 
 
-1. [Wallet registration](08_wallet_resistration) 
+1. [Wallet registration](08_wallet_registration) 
 
 1. [Block operations](09_block_operations) 
 
