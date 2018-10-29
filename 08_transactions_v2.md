@@ -22,11 +22,6 @@ const PURPOSE_SRCFEE = 0x01;
 const PURPOSE_DSTFEE = 0x02;
 const PURPOSE_GAS = 0x03;
 
-const KIND_TRANSFER = 0x00;
-const KIND_SRCFEE = 0x01;
-const KIND_DSTFEE = 0x02;
-const KIND_GAS = 0x03;
-
 const KIND_GENERIC = 0x10;
 const KIND_REGISTER = 0x11;
 const KIND_DEPLOY = 0x12;
@@ -506,8 +501,8 @@ $from = hex2bin("8000200002000003"); // AA010000003355443516
 $to = hex2bin("8000200002000005");   // AA010000003355443737
 
 $money = [
-    [KIND_TRANSFER, "SK", 17],
-    [KIND_SRCFEE, "FEE", 3],
+    [PURPOSE_TRANSFER, "SK", 17],
+    [PURPOSE_SRCFEE, "FEE", 3],
 ];
 
 
