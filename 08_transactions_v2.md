@@ -199,7 +199,7 @@ function tlv_add_timestamp($timestamp)
 {
     $len = 8;
 
-    return pack('CCN2', TAG_TIMESTAMP, $len, 0, $timestamp);
+    return pack('CCJ', TAG_TIMESTAMP, $len, $timestamp);
 }
 
 
