@@ -196,7 +196,7 @@ To do this, you need to make a request to url /api/tx/status/{txid}. ({txid} nee
     <td>The transaction has not shown in the block yet</td>
   </tr>
   <tr>
-    <td>{"res": “ok”}</td>
+    <td>{"res": "ok"}</td>
     <td>The transaction was included in the next block</td>
   </tr>
 </table>
