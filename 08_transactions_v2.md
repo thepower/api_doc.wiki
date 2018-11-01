@@ -97,10 +97,10 @@ For registration of a new wallet there is the 'register' transaction type. As we
 
 Here is an example of registration transaction body content (shown as json, binary data represented as base64-encoded strings):
 
-```json
+```
 {
   "k": 0x11,
-  "t": 1530106891372
+  "t": 1530106891372,
   "nonce": "T1umkWY=",
   "h": "Y6dVG5CvZacwlbf21oybiIHh/4h+8d2EJwF7Qp/GpCA=",
   "e": {}
@@ -145,7 +145,9 @@ After sorting the keys we'll get the following order:
 After concatenation step we'll get the following data:
 
 ```
-02266C9DAA52F9BB5AD73B77A703437E27A3344F36F1D4FF0C0267C3DEA2BC91D70234326DF0BDF60DA3E6D203B73C0D0C4DEE518BD60717C3B20C0D27812C7DADEB025348F9AD2BDC8E394B7C3C69FDD221F8C7F95B458D56AACD677C4C9ABF8E1AE7
+02266C9DAA52F9BB5AD73B77A703437E27A3344F36F1D4FF0C0267C3DEA2BC91D70234
+326DF0BDF60DA3E6D203B73C0D0C4DEE518BD60717C3B20C0D27812C7DADEB025348F9
+AD2BDC8E394B7C3C69FDD221F8C7F95B458D56AACD677C4C9ABF8E1AE7
 ```
 
 The next step is calculating the sha256 hash of this data. Please note, we should deal with binary data (i.e. string E7 in the example should be byte 0xE7 of binary data). We calculate the hash of binary data, NOT the string of ASCII symbols.
@@ -156,7 +158,7 @@ For the data in this example the sha256 hash is `CB32960606B0E3846D763B8DA8FE5EF
 
 In order to prevent mass wallets registration, we require a PoW calculation for every registration transaction. In our case, the PoW means you should change the transaction data to get a sha512 hash which meets special requirements. These requirements usually called difficulty.
 
-You can get the current difficulty of the shard by API call (GET) /api/settings. By this API call you'll get a JSON object. The value of the key settings.current.register.diff is the difficulty of this shard.
+You can get the current difficulty of the shard by API call (GET) `/api/settings`. By this API call you'll get a JSON object. The value of the key settings.current.register.diff is the difficulty of this shard.
 
 For example, if difficulty was 16 you should get a sha265 hash of the transaction with 16 leading bits of 0 (i.e. two leading bytes should be equal to 0). You should change the value of the 'nonce' key of the registration transaction to get a hash with 16 leading 0 bits.
 
@@ -332,7 +334,7 @@ Attribute 'p' (payload) is an array of 3 element arrays (0x93).
 
 Here is an example of payload (shown as JSON format):
 
-```json
+```
 [
   [ purpose, "currency name", amount ],
   [ purpose, "currency name", amount ],
@@ -386,7 +388,7 @@ a3 736967   91c476ff473045022052a6c53d04cded72c2beee500551d80e88
 
 The transaction container is a MessagePack fixmap (shown as JSON-like format, binary data shown as hex dump):
 
-```JSON
+```
 {
   "body":
       c45087a16b10a166c4088000200002000003a2746fc4088000200002000005a1
