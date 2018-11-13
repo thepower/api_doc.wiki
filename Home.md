@@ -29,14 +29,12 @@
 
 1. [Message Pack](06_msgpack)
 
-1. [Transactions v.1](07_transactions)
+1. [Transactions v.1 (deprecated)](07_transactions)
 
 1. [Transactions v.2](08_transactions_v2)
 
 1. [Transactions v.2 example](09_transactions_v2_example)
 
-1. [Wallet registration](10_wallet_registration)
+1. [Block operations](10_block_operations)
 
-1. [Block operations](11_block_operations)
-
-1. [API reference](12_api_reference)
+1. [API reference](11_api_reference)

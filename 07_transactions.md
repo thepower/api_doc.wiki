@@ -1,4 +1,5 @@
-## 7. Transactions
+## 7. Transactions (deprecated, please, see the next chapter where transaction v2 described)
+
 
  The change in the state of the blockchain occurs through transactions. Consider the following steps to create, sign, and send a financial transaction (sending money from one wallet to another).
 

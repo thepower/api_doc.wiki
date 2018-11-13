@@ -1,4 +1,4 @@
-## 9. Block operations
+## Block operations
 
 <table>
   <tr>

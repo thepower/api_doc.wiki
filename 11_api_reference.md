@@ -1,4 +1,4 @@
-## 10. API reference
+## API reference
 
 <table>
   <tr>
@@ -95,17 +95,6 @@ Example of use: <img src="https://github.com/thepower/api_doc/blob/master/wiki/r
 Request type: GET
 Response:
 Information about the structure and purpose of the fields will change</td>
-  </tr>
-  <tr>
-    <td>/register</td>
-    <td>Purpose: registration of a new wallet
-Request type: POST
-Input parameters:
-public_key (string): public wallet key in DER encoding (how to generate a pair of keys using openssl and convert them to DER format is described in the chapter on Cryptography).
-Response:
-txid (string): the transaction identifier after which the wallet will be created in the next block
-Example of use: <img src="https://github.com/thepower/api_doc/blob/master/wiki/raw/image16.png" alt="image16">
-</td>
   </tr>
 </table>
 
