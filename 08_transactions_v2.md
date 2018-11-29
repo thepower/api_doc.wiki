@@ -220,7 +220,15 @@ The sha512 hash of this transaction body is
 1872ea751e6b323c5d319a0fb5eb2f28c1fb2f8cad4e7d1b6ff8debbc52eb78f
 ```
 
-The first byte of the hash is 0x00. That means the difficulty of preparation for this transaction body is 8 (hash has 8 leading 0 bits or the first byte is 0x00).
+The binary representation of the first two bytes of that hash is
+
+```
+00000000  00010100
+  0x00      0x14
+```
+
+As you can see, this hash has 11 leading 0 bits, so the difficulty of preparation for this transaction body is 11.
+
 
 
 ## BSig container and signature format
